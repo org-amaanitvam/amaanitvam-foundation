@@ -460,3 +460,69 @@ body[data-page="contact"] .floating-donate {
         transition: none !important;
     }
 }
+
+/* =========================================
+   Email Address + Send Code Button
+========================================= */
+
+body[data-page="contact"] .contact-email-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 6px 8px 6px 18px;
+    background: #F3E8DC;
+    border: 1px solid #E8D5C3;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+body[data-page="contact"] .contact-email-row .form-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+body[data-page="contact"] .contact-email-row .form-input:focus {
+    border: none;
+    box-shadow: none;
+}
+
+body[data-page="contact"] .contact-email-row:focus-within {
+    border-color: #A64F70;
+    box-shadow: 0 0 0 3px rgba(166, 79, 112, 0.12);
+}
+
+body[data-page="contact"] .contact-otp-send-btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #A64F70;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+body[data-page="contact"] .contact-otp-send-btn:hover {
+    background: #913F60;
+}
+
+@media (max-width: 480px) {
+    body[data-page="contact"] .contact-email-row {
+        gap: 5px;
+        padding-left: 12px;
+    }
+
+    body[data-page="contact"] .contact-otp-send-btn {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+}
